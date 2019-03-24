@@ -4,6 +4,8 @@ We **highly** recommend setting custom external nameservers instead of putting y
 
 The files you create in this repository are appended directly to the .o zone. Thus, you **should not** add records like `SOA` to this repo. You should only add records for the domain indicated by the file name. If you want another domain, create another file.
 
+**Too complicated?** We can also create your zones for you if you [create an issue](https://github.com/moderntld/.o/issues/new) with instructions for us, or email us at `jonah@opennic.org` with instructions (if you don't have a GitHub account, for example).
+
 ## Example Scenarios
 
 These are the most common scenarios for new zones. Note we use `example.o` and other example strings and IP addresses throughout these guides. Change these to match your configuration accordingly.
