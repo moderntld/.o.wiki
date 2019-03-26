@@ -8,6 +8,14 @@ The files you create in this repository are appended directly to the .o zone. Th
 
 **Too complicated?** We can also create your zones for you if you [create an issue](https://github.com/moderntld/.o/issues/new) with instructions for us, or email us at `jonah@opennic.org` with instructions (if you don't have a GitHub account, for example). However, creating a Pull Request will always be the _fastest_ method.
 
+## Steps
+
+1. [Fork this repo](https://github.com/moderntld/.o/fork) using the **Fork** button at the top of this page.
+2. Create a file in `/zone` named after your domain. `example.o` would become `/zone/example` for instance.
+3. Complete the file with your zone information. (No SOA, only A, AAAA, CNAME, etc. in [normal resource record format](https://www.cisco.com/c/en/us/support/docs/ip/domain-name-system-dns/12684-dns-resource.html#t3)).
+4. Save your file and [submit a Pull Request for this repo](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork).
+5. Double check to make sure your pull request [appears on this page](https://github.com/moderntld/.o/pulls). You need to submit your changes to that page for them to be accepted. Changes to your fork or local copy will not be applied to the zone on OpenNIC!
+
 ## Example Scenarios
 
 These are the most common scenarios for new zones. Note we use `example.o` and other example strings and IP addresses throughout these guides. Change these to match your configuration accordingly.
