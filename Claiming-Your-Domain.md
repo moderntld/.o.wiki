@@ -13,6 +13,17 @@ The files you create in this repository are appended directly to the .o zone. Th
 1. [Fork this repo](https://github.com/moderntld/.o/fork) using the **Fork** button at the top of this page.
 2. Create a file in `/zone` named after your domain. `example.o` would become `/zone/example` for instance.
 3. Complete the file with your zone information. (No SOA, only A, AAAA, CNAME, etc. in [normal resource record format](https://www.cisco.com/c/en/us/support/docs/ip/domain-name-system-dns/12684-dns-resource.html#t3)).
+   - At the beginning of each line you should include your domain name, like so:
+
+     ```example  IN  NS  ns1.example.libre.```
+
+     **Not** like this:
+
+     ```example.o.  IN  NS  ns1.example.libre.```
+
+     And **not** like this:
+
+     ```         IN  NS  ns1.example.libre.```
 4. Save your file and [submit a Pull Request for this repo](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork).
 5. Double check to make sure your pull request [appears on this page](https://github.com/moderntld/.o/pulls). You need to submit your changes to that page for them to be accepted. Changes to your fork or local copy will not be applied to the zone on OpenNIC!
 
