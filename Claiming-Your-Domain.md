@@ -1,3 +1,5 @@
+* Please be sure to go through the [list of reserved domains](https://github.com/moderntld/.o/wiki/Name-Restrictions) before submitting a request.
+
 To claim your domain, simply create a file in the [`/zone`](https://github.com/moderntld/.o/tree/master/zone) folder in this repository named after your domain, and include the records you wish to have added in typical BIND format. See [`/zone/moderntld`](https://github.com/moderntld/.o/blob/master/zone/moderntld) to view `moderntld.o`'s zone.
 
 We **highly** recommend setting custom external nameservers instead of putting your A, AAAA, CNAME, etc. records in this repository! Changes to files in this repo are subject to a relatively long Pull Request process, whereas if you use your own external nameservers, you can make changes to your domain instantly!
